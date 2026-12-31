@@ -1,0 +1,36 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android
+local.properties
+*.iml
+.idea/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Kotlin
+.kotlin/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+
+# Local release signing and keys (never commit)
+signing/
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+
+# Local build / publish output
+dist/

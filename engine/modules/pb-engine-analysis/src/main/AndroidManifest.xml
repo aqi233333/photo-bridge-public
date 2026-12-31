@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <service android:name="com.photobridge.engine.analysis.PortraitAnalysisService" android:process=":analysis" android:exported="false" />
+    </application>
+</manifest>

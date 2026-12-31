@@ -1,0 +1,3 @@
+package com.photobridge.engine.gpu
+
+enum class GpuRoute { GPU, FALLBACK_UNSUPPORTED, FALLBACK_DISABLED, FALLBACK_ERROR, FALLBACK_CONTEXT_LOST, FALLBACK_BUDGET }

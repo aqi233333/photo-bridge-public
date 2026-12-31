@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 26" width="520" height="26" role="img" aria-label="Android 9+, arm64-v8a, Kotlin, Jetpack Compose, GPL-3.0-only">
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="white">
+  <rect x="0" width="95" height="26" rx="6" fill="#145D4A"/>
+  <text x="47.5" y="17.5">Android 9+</text>
+  <rect x="101" width="91" height="26" rx="6" fill="#334155"/>
+  <text x="146.5" y="17.5">arm64-v8a</text>
+  <rect x="198" width="63" height="26" rx="6" fill="#6040A4"/>
+  <text x="229.5" y="17.5">Kotlin</text>
+  <rect x="267" width="139" height="26" rx="6" fill="#205692"/>
+  <text x="336.5" y="17.5">Jetpack Compose</text>
+  <rect x="412" width="108" height="26" rx="6" fill="#374151"/>
+  <text x="466.0" y="17.5">GPL-3.0-only</text>
+</g>
+</svg>

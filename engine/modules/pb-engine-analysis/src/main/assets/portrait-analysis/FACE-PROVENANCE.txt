@@ -1,0 +1,18 @@
+MediaPipe Face Landmarker, float16 version 1, unmodified official task bundle.
+Source: https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
+Size: 3758596 bytes
+SHA256: 64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff
+Authors: Google / The MediaPipe Authors.
+License: Apache License, Version 2.0; see LICENSE-Apache-2.0.txt and existing full NOTICE-MediaPipe-1.1.1.txt.
+The model cards explicitly state Apache 2.0. Official model cards and their SHA-256 values:
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20MediaPipe%20Face%20Mesh%20V2.pdf
+SHA256 c6add060f4ebfb37b2690136b6c711c7e5fcb7038baa2649ae3338b83979565a
+https://storage.googleapis.com/mediapipe-assets/MediaPipe%20BlazeFace%20Model%20Card%20%28Short%20Range%29.pdf
+SHA256 cd335c06fc0de7807cd815a0777a697932598bcdb28fa98adaaabf847485f758
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20Blendshape%20V2.pdf
+SHA256 c8e9cf60a39998f4b341740623917590e050d1c97004e2de4568d84e026445ae
+Runtime: com.google.mediapipe:tasks-vision:1.1.1 / tasks-core:1.1.1, Apache-2.0.
+PHOTOBRIDGE adapter: CPU IMAGE, up to 8 faces, detection/presence/tracking thresholds 0.5; blendshape/matrix outputs disabled.
+Input: full EXIF-normalized Base image with fixed develop scheme, <=512 per side, JPEG quality 95. Does not apply creative nodes/crop/presentation.
+Output: actual 478 XYZ landmarks per detected face; transient ordering, no inferred identity or saved person binding. No-face is distinct from model/runtime failure.
+No model weights or bundle metadata have been modified. Detection quality may degrade with lighting, occlusion, small faces and poses; one reference image is not broad quality validation.

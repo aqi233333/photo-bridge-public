@@ -1,0 +1,27 @@
+# LibRaw binaries
+
+`<abi>/libraw.so` is copied from the AndroidLibRaw 2.0.7 AAR
+(`com.github.dburckh:AndroidLibRaw`) so the `libphotobridge_raw.so` JNI library can link
+against LibRaw's C API.
+
+LibRaw offers a choice of LGPL-2.1 or CDDL-1.0. PhotoBridge uses the
+LGPL-2.1 option. See COPYRIGHT and LICENSE.LGPL in this directory.
+
+- https://www.libraw.org/
+- https://github.com/LibRaw/LibRaw
+
+These binaries are used as a shared library; they are not modified here.
+
+The source bundle third_party/LibRaw-0.21.4-source.zip in the repository
+contains both pinned source trees, the CMake build scripts and NDK build
+instructions in SOURCE-INFO.txt. Distribute it alongside the prebuilt
+libraries. Upstream revisions:
+
+- https://github.com/dburckh/AndroidLibRaw/tree/5e6471b96c0fb0528970c1f1412313d470f11491
+- https://github.com/LibRaw/LibRaw/tree/9646d776c7c61976080a8f2be67928df0750493e
+- https://github.com/LibRaw/LibRaw-cmake/tree/35127051d127f1e1e3dc0ec3a9f59fa48a244ddd
+- To relink with a modified LibRaw, rebuild `libraw.so` for the target ABI and
+  replace it in this module's prebuilt `libraw/<abi>/` directory, then rebuild
+  `pb-engine-raw` and the app. The JNI bridge links LibRaw as a separate shared
+  library. Both arm64-v8a and x86_64 prebuilts are in the source repository.
+- See the repository-level `THIRD-PARTY-NOTICES.md` for the summary notice.

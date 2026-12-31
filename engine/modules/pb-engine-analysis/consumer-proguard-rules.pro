@@ -1,0 +1,2 @@
+-keep class com.photobridge.engine.analysis.PortraitAnalysisService { *; }
+-keep class com.photobridge.engine.analysis.PortraitAnalysisService$* { *; }

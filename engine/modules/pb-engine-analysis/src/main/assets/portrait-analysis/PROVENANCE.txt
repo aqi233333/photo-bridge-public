@@ -1,0 +1,15 @@
+MediaPipe Selfie Multiclass Image Segmenter (float32, version 1)
+Model authors: Adel Ahmadyan, Google. Model date: May 10, 2023.
+License: Apache License, Version 2.0 (see LICENSE-Apache-2.0.txt).
+Unmodified model, 16371837 bytes.
+SHA256: c6748b1253a99067ef71f7e26ca71096cd449baefa8f101900ea23016507e0e0
+Source: https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/1/selfie_multiclass_256x256.tflite
+Official model card: https://storage.googleapis.com/mediapipe-assets/Model%20Card%20Multiclass%20Segmentation.pdf
+Model card SHA256: 59372fce0666d4c75b3877540fa77f80ac4b2a0f75e914711417f85fc490a9e6
+The card explicitly licenses the model under Apache 2.0. The Apache-2.0 license text is in LICENSE-Apache-2.0.txt in this directory.
+Runtime: com.google.mediapipe:tasks-vision:1.1.1 and tasks-core:1.1.1, The MediaPipe Authors, Apache-2.0.
+Runtime source: https://github.com/google-ai-edge/mediapipe
+Adapter by PhotoBridge. CPU inference; bilinear stretch to 256x256 as PHOTOBRIDGE.
+Class order: background, hair, body-skin, face-skin, clothes, others.
+Not pixel-perfect; lighting, occlusion, and motion may degrade masks. This use only gates photographic reference colors.
+Both runtime AARs ship the identical META-INF/NOTICE; the full unmodified text is preserved once as NOTICE-MediaPipe-1.1.1.txt.

@@ -1,0 +1,114 @@
+{
+  "entries": [
+    {
+      "id": "PB00000001",
+      "name": "生活",
+      "category": "精选",
+      "group": "精选|人文",
+      "thumb": "filter_thumbs/lifestyle.png",
+      "lut": "builtin:pb_original_lifestyle",
+      "available": true,
+      "pro": false
+    },
+    {
+      "id": "PB00000002",
+      "name": "肖像",
+      "category": "精选",
+      "group": "精选|人文",
+      "thumb": "filter_thumbs/portrait.png",
+      "lut": "builtin:pb_original_portrait",
+      "available": true,
+      "pro": false
+    },
+    {
+      "id": "PB00000003",
+      "name": "街头",
+      "category": "精选",
+      "group": "精选|人文",
+      "thumb": "filter_thumbs/street.png",
+      "lut": "builtin:pb_original_street",
+      "available": true,
+      "pro": false
+    },
+    {
+      "id": "PB00000004",
+      "name": "柔和",
+      "category": "精选",
+      "group": "精选|清新",
+      "thumb": "filter_thumbs/soft.png",
+      "lut": "builtin:pb_original_soft",
+      "available": true,
+      "pro": false
+    },
+    {
+      "id": "PB00000005",
+      "name": "清新",
+      "category": "精选",
+      "group": "精选|清新",
+      "thumb": "filter_thumbs/fresh.png",
+      "lut": "builtin:pb_original_fresh",
+      "available": true,
+      "pro": false
+    },
+    {
+      "id": "PB00000006",
+      "name": "粉白",
+      "category": "精选",
+      "group": "精选|清新",
+      "thumb": "filter_thumbs/soft_pink.png",
+      "lut": "builtin:pb_original_soft_pink",
+      "available": true,
+      "pro": false
+    },
+    {
+      "id": "PB00000007",
+      "name": "胶片",
+      "category": "精选",
+      "group": "精选|氛围",
+      "thumb": "filter_thumbs/film.png",
+      "lut": "builtin:pb_original_film",
+      "available": true,
+      "pro": false
+    },
+    {
+      "id": "PB00000008",
+      "name": "蓝调",
+      "category": "精选",
+      "group": "精选|氛围",
+      "thumb": "filter_thumbs/blue_tone.png",
+      "lut": "builtin:pb_original_blue_tone",
+      "available": true,
+      "pro": false
+    },
+    {
+      "id": "PB00000009",
+      "name": "赛博",
+      "category": "精选",
+      "group": "精选|氛围",
+      "thumb": "filter_thumbs/cyberpunk.png",
+      "lut": "builtin:pb_original_cyberpunk",
+      "available": true,
+      "pro": false
+    },
+    {
+      "id": "PB00000010",
+      "name": "青橙",
+      "category": "精选",
+      "group": "精选|电影",
+      "thumb": "filter_thumbs/teal_orange.png",
+      "lut": "builtin:pb_original_teal_orange",
+      "available": true,
+      "pro": false
+    },
+    {
+      "id": "PB00000011",
+      "name": "黑金",
+      "category": "精选",
+      "group": "精选|电影",
+      "thumb": "filter_thumbs/black_gold.png",
+      "lut": "builtin:pb_original_black_gold",
+      "available": true,
+      "pro": false
+    }
+  ]
+}

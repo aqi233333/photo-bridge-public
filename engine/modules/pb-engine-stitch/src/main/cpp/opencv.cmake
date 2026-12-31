@@ -1,0 +1,17 @@
+if(NOT OpenCV_DIR OR NOT EXISTS "${OpenCV_DIR}/OpenCVConfig.cmake")
+    set(cache "${CMAKE_CURRENT_LIST_DIR}/../../../build/opencv")
+    file(MAKE_DIRECTORY "${cache}")
+    file(LOCK "${cache}/install.lock" GUARD FILE TIMEOUT 600)
+    set(OpenCV_DIR "${cache}/OpenCV-android-sdk/sdk/native/jni")
+    if(NOT EXISTS "${cache}/4.12.0.ready")
+        set(archive "${cache}/opencv-4.12.0.zip")
+        file(DOWNLOAD "https://github.com/opencv/opencv/releases/download/4.12.0/opencv-4.12.0-android-sdk.zip"
+             "${archive}" TLS_VERIFY ON
+             EXPECTED_HASH SHA256=fd7f2332331b4eb8b67e55137281cfb16823c9399d90deb9cfa3476783b99e35)
+        file(ARCHIVE_EXTRACT INPUT "${archive}" DESTINATION "${cache}" PATTERNS "OpenCV-android-sdk/sdk/native/*")
+        file(WRITE "${cache}/4.12.0.ready" "4.12.0")
+    endif()
+endif()
+set(OpenCV_STATIC ON)
+find_package(OpenCV 4.12 REQUIRED COMPONENTS stitching features2d calib3d imgproc core)
+target_link_libraries(pbstitch ${OpenCV_LIBS})
